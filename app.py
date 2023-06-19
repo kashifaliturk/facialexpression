@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from PIL import Image
 from flask import Flask, render_template, request
 from keras.models import load_model
